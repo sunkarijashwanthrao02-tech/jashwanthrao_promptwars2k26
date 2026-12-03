@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "Connected career intelligence platform unifying discovery, skill roadmaps, learning, projects, opportunities, identity, job matching, and an AI Career Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
